@@ -1,75 +1,37 @@
-# Nuxt Minimal Starter
+# Nuxt 4 PWA App
 
-Look at the [Nuxt documentation](https://nuxt.com/docs/getting-started/introduction) to learn more.
+A Vue 3 / Nuxt 4 progressive web application.
+
+## Stack
+
+- **Framework**: Nuxt 4 + Vue 3
+- **Styling**: TailwindCSS + DaisyUI
+- **Forms**: FormKit
+- **Images**: @nuxt/image
+- **Dark Mode**: @nuxtjs/color-mode
+- **Maps**: @nuxtjs/leaflet
+- **PWA**: @vite-pwa/nuxt
+- **Utilities**: VueUse (@vueuse/core, @vueuse/nuxt)
+- **Charts**: Chart.js + vue-chartjs
+- **Calendar**: vue-cal
+- **Auth**: jwt-decode
+- **Utils**: md5
 
 ## Setup
 
-Make sure to install dependencies:
-
 ```bash
-# npm
 npm install
-
-# pnpm
-pnpm install
-
-# yarn
-yarn install
-
-# bun
-bun install
 ```
 
 ## Development Server
 
-Start the development server on `http://localhost:3000`:
-
 ```bash
-# npm
 npm run dev
-
-# pnpm
-pnpm dev
-
-# yarn
-yarn dev
-
-# bun
-bun run dev
 ```
 
 ## Production
 
-Build the application for production:
-
 ```bash
-# npm
 npm run build
-
-# pnpm
-pnpm build
-
-# yarn
-yarn build
-
-# bun
-bun run build
-```
-
-Locally preview production build:
-
-```bash
-# npm
 npm run preview
-
-# pnpm
-pnpm preview
-
-# yarn
-yarn preview
-
-# bun
-bun run preview
 ```
-
-Check out the [deployment documentation](https://nuxt.com/docs/getting-started/deployment) for more information.
